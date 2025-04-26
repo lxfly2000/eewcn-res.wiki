@@ -7,7 +7,7 @@
 ## 创建Mapbox样式
 关于创建账号和Token等内容请自行查阅[Mapbox官网](https://lxfly2000.github.io/eewcn-res/link.htm?key=Mapbox)文档。
 1. 登录Mapbox账号，进入 https://console.mapbox.com/studio 页面
-2. 选择“New style”右边的▼，“Upload”
+2. 选择“New style”右边的▼，点击“Upload”
 
 ![2](https://github.com/user-attachments/assets/f6544944-b8bc-40e3-9359-b9de215bb07d)
 3. 点击“Select a file”，选择`style.json`，然后点“Customize”
