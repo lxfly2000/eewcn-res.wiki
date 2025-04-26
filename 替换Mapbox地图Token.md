@@ -3,7 +3,8 @@
 如果你不知道怎么操作可考虑[到本程序的赞助页面赞助本项目](https://lxfly2000.github.io/eewcn-res/link.htm?key=eewcnafdian)以使用程序自带的Token.
 ## Mapbox暗色样式文件
 如需保持原来的暗色样式，请下载此文件，并解压`style.json`：
-* 🔗 [Mapbox_Monochrome-for-EEW-CN.zip](https://github.com/user-attachments/files/19919358/Mapbox_Monochrome-for-EEW-CN.zip)
+
+🔗 [Mapbox_Monochrome-for-EEW-CN.zip](https://github.com/user-attachments/files/19919358/Mapbox_Monochrome-for-EEW-CN.zip)
 ## 创建Mapbox样式
 关于创建账号和Token等内容请自行查阅[Mapbox官网](https://lxfly2000.github.io/eewcn-res/link.htm?key=Mapbox)文档。
 1. 登录Mapbox账号，进入 https://console.mapbox.com/studio 页面
