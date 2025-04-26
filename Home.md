@@ -1,4 +1,4 @@
-# EEWCN使用帮助
+EEWCN使用帮助
 ## 安装和使用
 [点此查看](https://github.com/lxfly2000/eewcn-res/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 
