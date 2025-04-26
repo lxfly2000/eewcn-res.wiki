@@ -1,9 +1,9 @@
 # EEWCN使用帮助
 ## 安装和使用
-请到[下载页](https://lxfly2000.github.io/eewcn-res/link.htm?key=DownloadLatest)中查看。
+[点此查看](https://github.com/lxfly2000/eewcn-res/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 
-## 常见错误信息
-[此处](https://github.com/lxfly2000/eewcn-res/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF%E4%BF%A1%E6%81%AF)整理了一些常见错误信息。
+## 常见问题
+[点此查看](https://github.com/lxfly2000/eewcn-res/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 ## 为什么不做多数据源支持？
 这个程序最初是从2023年4月开始制作的，当时网上还找不到一款免费好用的PC端地震预警软件（唯一比较好用的[CEIV2](https://lxfly2000.github.io/eewcn-res/link.htm?key=CEIV)现已无法使用），因此我制作了这个程序以填补PC端地震预警软件的空白，你在使用本程序时应选择你所在区域的单一地震数据源以实现日常使用目的的地震预警。
