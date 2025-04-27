@@ -6,6 +6,3 @@
 
 ## 常见问题
 [点此查看](https://github.com/lxfly2000/eewcn-res/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
-
-## 其他问题
-请[在Issue中查找](https://github.com/lxfly2000/eewcn-res/issues)，如果未找到可[开新Issue](https://github.com/lxfly2000/eewcn-res/issues/new)。
