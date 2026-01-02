@@ -15,3 +15,9 @@
 4. 进入编辑页面后选择右上角“Share”  
 ![Share页面](https://github.com/user-attachments/assets/cd103d9f-f925-479b-91e7-055e14356c86)
 5. 将Token和Style分别复制到设置文件中的`mapboxAccessToken`和`mapboxStyle`中。
+## 如果你使用MapLibre
+1. 按以上步骤配置好后，打开程序，正常情况下你应该会看到“不支持Mapbox链接”的提示
+![不支持Mapbox链接](https://github.com/user-attachments/assets/9d664b74-3021-48b3-a6d8-e572a9ca961c)
+2. 在地图上右键选择“将Mapbox style转换为MapLibre style.json”
+![菜单](https://github.com/user-attachments/assets/6f0d0115-685a-4491-9bfd-8827ad19ca8d)
+3. 重新启动程序。
