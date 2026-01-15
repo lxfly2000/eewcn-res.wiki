@@ -1,3 +1,6 @@
+本页提供的不同语言版本的内容若有冲突，以中文版为准。
+
+If there is any conflict between the content in different languages, the Chinese version shall prevail.
 ## 隐私政策
 本页所提到的“隐私”、“敏感数据”指的是你的个人信息，包括但不限于如姓名、电话号码、住址、邮箱、社交账号、IP地址、生物识别数据等。
 
