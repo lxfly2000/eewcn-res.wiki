@@ -6,3 +6,9 @@
 
 ## 常见问题
 [点此查看](https://github.com/lxfly2000/eewcn-res/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+
+## 使用条款
+使用本软件即表示您同意本软件的使用条款，[点此查看](https://github.com/lxfly2000/eewcn-res/wiki/Terms-of-Use)
+
+## 隐私政策
+使用本软件即表示您同意本软件的隐私政策，[点此查看](https://github.com/lxfly2000/eewcn-res/wiki/Privacy-Policy)
