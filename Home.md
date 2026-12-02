@@ -15,3 +15,6 @@
 
 ## 编写自定义脚本
 [点此查看](https://github.com/lxfly2000/eewcn-res/wiki/%E7%BC%96%E5%86%99%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%B0%E6%8D%AE%E6%BA%90%E8%84%9A%E6%9C%AC)
+
+## 修改程序界面
+[点此查看](https://github.com/lxfly2000/eewcn-res/wiki/%E4%BF%AE%E6%94%B9%E7%A8%8B%E5%BA%8F%E7%95%8C%E9%9D%A2)
